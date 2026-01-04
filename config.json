@@ -1,0 +1,38 @@
+{
+  "voice": "ngochuyen",
+  "speed": 1.0,
+  "splitConfig": {
+    "maxCharsPerFile": 2400
+  },
+  "pauseConfig": {
+    "commaMs": 80,
+    "periodMs": 300,
+    "questionMs": 300,
+    "exclamationMs": 300,
+    "newlineMs": 300
+  },
+  "chunkConfig": {
+    "maxLength": 150,
+    "minLength": 30
+  },
+  "audioConfig": {
+    "normalize": true,
+    "normalizePeak": 0.88,
+    "trimSilence": true,
+    "silenceThreshold": 0.002,
+    "silenceMinSamples": 480
+  },
+  "loggingConfig": {
+    "logChunks": true,
+    "logChunksInterval": 10,
+    "verbose": false
+  },
+  "comments": {
+    "voice": "Model voice name (e.g., vi_VN-vais1000-low)",
+    "speed": "Speech speed multiplier (1.0 = normal, 0.5 = slower, 2.0 = faster)",
+    "pauseConfig": "Pause duration in milliseconds for different punctuation marks",
+    "chunkConfig": "Text chunk size configuration",
+    "audioConfig": "Audio post-processing options",
+    "loggingConfig": "Logging and debugging options"
+  }
+}

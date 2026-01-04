@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "onnxruntime-node": "^1.23.2"
+  },
+  "type": "module",
+  "name": "tts-project",
+  "version": "1.0.0",
+  "description": "TTS file processing with split support"
+}
